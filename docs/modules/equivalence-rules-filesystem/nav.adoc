@@ -1,1 +1,2 @@
-* xref:index.adoc[Filesystem Rules Guide]
+.Equivalence Rules: Filesystem
+* xref:index.adoc[Overview]
