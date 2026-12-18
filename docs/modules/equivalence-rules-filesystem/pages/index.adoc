@@ -21,8 +21,8 @@ rules/
 
 An **intent** is an abstract placeholder. Instead of hardcoding `/usr/lib/x86_64-linux-gnu` in your scripts or code, you map the intent `lib_dir`. The ≡quivalence ≡ngine resolves the abstract intent to the concrete path based on the host configuration rules.
 
-.Example `rules/linux/ubuntu/lib_dir.sdl`
-[source,sdl]
+.Example `rules/linux/ubuntu/lib_dir.kdl`
+[source,kdl]
 ----
 intent "lib_dir" {
   linux/ubuntu/22.04: "/usr/lib/x86_64-linux-gnu"
